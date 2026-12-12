@@ -1,0 +1,2 @@
+# Beta testers: one Tester ID per line, anything after it is a note.
+# A tester finds the ID at the bottom of Settings > Your data > View activity log.
